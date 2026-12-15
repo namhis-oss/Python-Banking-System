@@ -1,0 +1,33 @@
+====== PYTHON BANKING SYSTEM ======
+1. Create Account
+2. Deposit Money
+3. Withdraw Money
+4. Check Balance
+5. Transaction History
+6. Exit
+
+Enter your choice: 1
+Enter customer name: Namhis
+Enter opening balance: Rs. 5000
+
+Select Account Type
+1. Savings Account
+2. Current Account
+Enter choice: 1
+
+Account created successfully!
+Your Account Number: 1001
+
+====== PYTHON BANKING SYSTEM ======
+1. Create Account
+2. Deposit Money
+3. Withdraw Money
+4. Check Balance
+5. Transaction History
+6. Exit
+
+Enter your choice: 2
+Enter account number: 1001
+Enter deposit amount: Rs. 2000
+Deposit successful!
+Current balance: Rs. 7000.00
